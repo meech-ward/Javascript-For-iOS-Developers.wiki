@@ -1,5 +1,7 @@
 ## Exercise
 
+> Note: If you get stuck and need help, here's a half completed version of this assignment: <https://github.com/meech-ward/Javascript-For-iOS-Developers/wiki/Half-Completed-Albums>
+
 You are going to implement a program that manages music playlists using objects and arrays.
 
 The program will consist of:
