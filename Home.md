@@ -1,5 +1,6 @@
 Welcome to the Javascript-For-iOS-Developers wiki!
 
+Make sure you take a look at the [set up instructions](https://github.com/meech-ward/Javascript-For-iOS-Developers/wiki/Installation) before trying any of the challenges.
 
 ## Challenges:
 
