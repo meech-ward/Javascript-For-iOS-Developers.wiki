@@ -18,7 +18,7 @@ const app = express();
 const port = process.env.PORT || 8080; // default port 8080
 
 app.get("/", (req, res) => {
-  res.end("Hello iOS Developers!");
+  res.send("Hello iOS Developers!");
 });
 
 app.listen(port, () => {
